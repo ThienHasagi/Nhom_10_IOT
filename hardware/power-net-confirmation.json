@@ -1,0 +1,10 @@
+{
+  "confirmed_by": "user visual observation",
+  "net": "VIN ESP32",
+  "connected_to": [
+    "MQ-3 VCC",
+    "LCD1602 assembly VCC"
+  ],
+  "voltage_measured": false,
+  "independent_continuity_measurement": false
+}

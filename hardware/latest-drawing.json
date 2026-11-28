@@ -1,0 +1,14 @@
+{
+  "pdf": "So_do_mach_IoT_moi_nhat.pdf",
+  "svg": "So_do_nguyen_ly_tai_dung.svg",
+  "style": "presentation",
+  "pages": 3,
+  "firmware_modified": false,
+  "sha256": "91591cb52c89e3571861369edb8fad1aa44f3dd4b7b69d361e10a6d4d5c7482d",
+  "source_materials_preserved": true,
+  "removed_labels": [
+    "module pin order caption",
+    "ADC1_CH0",
+    "ADC1"
+  ]
+}

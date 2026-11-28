@@ -1,0 +1,18 @@
+{
+  "editable_slides": 8,
+  "speaker_notes": 8,
+  "planned_duration_seconds": 600,
+  "pdf_pages": 8,
+  "native_powerpoint_export": true,
+  "powerpoint_reopen_verified": true,
+  "source_pdf": "D:/IOT/hardware/So_do_mach_IoT_moi_nhat.pdf",
+  "removed_sections": [
+    "06 - Bằng chứng hoạt động",
+    "07 - Kịch bản trình diễn"
+  ],
+  "source_integration": {
+    "schematic_slide": 4,
+    "connection_table_slide": 3,
+    "operating_sequence_slide": 6
+  }
+}

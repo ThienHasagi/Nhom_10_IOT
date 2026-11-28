@@ -1,0 +1,17 @@
+{
+  "confirmed_by": "user",
+  "view": "same orientation as close-up photo supplied by user",
+  "right_to_left": [
+    "A0",
+    "D0",
+    "GND",
+    "VCC"
+  ],
+  "left_to_right": [
+    "VCC",
+    "GND",
+    "D0",
+    "A0"
+  ],
+  "physical_continuity_to_esp32_measured": false
+}

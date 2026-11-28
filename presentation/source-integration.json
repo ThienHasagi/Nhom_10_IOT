@@ -1,0 +1,20 @@
+{
+  "source_pdf": "D:\\IOT\\hardware\\So_do_mach_IoT_moi_nhat.pdf",
+  "source_sha256": "91591cb52c89e3571861369edb8fad1aa44f3dd4b7b69d361e10a6d4d5c7482d",
+  "source_pages_used": [
+    1,
+    2,
+    3
+  ],
+  "placement": {
+    "page1": "Slide 4 - native functional schematic",
+    "page2": "Slide 3 - hardware connection table",
+    "page3": "Slide 6 - firmware operating sequence"
+  },
+  "removed_sections": [
+    "06 - Bằng chứng hoạt động",
+    "07 - Kịch bản trình diễn"
+  ],
+  "slides": 8,
+  "planned_seconds": 600
+}

@@ -1,0 +1,15 @@
+{
+  "port": "COM5",
+  "baud": 115200,
+  "duration_seconds_approximately": 20,
+  "complete_sensor_lines": 8,
+  "adc_min": 335,
+  "adc_max": 346,
+  "display_values": [
+    0
+  ],
+  "new_firmware_banner_seen": false,
+  "blynk_ready_seen": false,
+  "boot_reset_reason_seen": false,
+  "incomplete_fragments_present": true
+}

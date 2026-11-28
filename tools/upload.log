@@ -1,0 +1,272 @@
+Processing esp32dev (platform: espressif32 @ 8.0.0; board: esp32dev; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32dev.html
+PLATFORM: Espressif 32 (8.0.0) > Espressif ESP32 Dev Module
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 4.30312.261016 (3.3.12) 
+ - framework-arduinoespressif32-esp32-libs @ 3.3.12 
+ - tool-esptool @ 2.50400.0 (5.4.0) 
+ - tool-mkfatfs @ 2.0.1 
+ - tool-mklittlefs @ 1.203.210628 (2.3) 
+ - tool-mkspiffs @ 2.230.0 (2.30) 
+ - tool-riscv32-esp-elf-gdb @ 11.2.0+20220823 
+ - tool-xtensa-esp-elf-gdb @ 11.2.0+20230208 
+ - toolchain-riscv32-esp @ 14.2.0+20260121 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20260121
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 47 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Blynk @ 1.4.0
+|-- LiquidCrystal_I2C @ 1.1.4
+|-- Preferences @ 3.3.12
+|-- WiFi @ 3.3.12
+|-- Wire @ 3.3.12
+Building in release mode
+Compiling .pio\build\esp32dev\src\main.cpp.o
+Building .pio\build\esp32dev\bootloader.bin
+Generating partitions .pio\build\esp32dev\partitions.bin
+Compiling .pio\build\esp32dev\libfb6\BlynkNcpDriver\BlynkRpcCRC8.c.o
+Compiling .pio\build\esp32dev\libfb6\BlynkNcpDriver\BlynkRpcClientWeakImpl.c.o
+Compiling .pio\build\esp32dev\libfb6\BlynkNcpDriver\BlynkRpcInfra.c.o
+Compiling .pio\build\esp32dev\libfb6\BlynkNcpDriver\BlynkRpcInfraUart.c.o
+Compiling .pio\build\esp32dev\libfb6\BlynkNcpDriver\BlynkRpcUartFraming.c.o
+Compiling .pio\build\esp32dev\libfb6\BlynkNcpDriver\MessageBuffer.c.o
+Compiling .pio\build\esp32dev\libfb6\BlynkNcpDriver\MessageWriter.c.o
+Compiling .pio\build\esp32dev\libbda\Network\NetworkClient.cpp.o
+Compiling .pio\build\esp32dev\libbda\Network\NetworkEvents.cpp.o
+Compiling .pio\build\esp32dev\libbda\Network\NetworkInterface.cpp.o
+Compiling .pio\build\esp32dev\libbda\Network\NetworkManager.cpp.o
+Compiling .pio\build\esp32dev\libbda\Network\NetworkServer.cpp.o
+Compiling .pio\build\esp32dev\libbda\Network\NetworkUdp.cpp.o
+Compiling .pio\build\esp32dev\lib75a\WiFi\AP.cpp.o
+esptool v5.4.0
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+Compiling .pio\build\esp32dev\lib75a\WiFi\STA.cpp.o
+Compiling .pio\build\esp32dev\lib75a\WiFi\WiFi.cpp.o
+Compiling .pio\build\esp32dev\lib75a\WiFi\WiFiAP.cpp.o
+Compiling .pio\build\esp32dev\lib75a\WiFi\WiFiGeneric.cpp.o
+Compiling .pio\build\esp32dev\lib75a\WiFi\WiFiMulti.cpp.o
+Compiling .pio\build\esp32dev\lib75a\WiFi\WiFiSTA.cpp.o
+Compiling .pio\build\esp32dev\lib75a\WiFi\WiFiScan.cpp.o
+Archiving .pio\build\esp32dev\libfb6\libBlynkNcpDriver.a
+Compiling .pio\build\esp32dev\lib38b\Blynk\utility\BlynkDebug.cpp.o
+Compiling .pio\build\esp32dev\lib38b\Blynk\utility\BlynkHandlers.cpp.o
+Compiling .pio\build\esp32dev\lib38b\Blynk\utility\BlynkHelpers.cpp.o
+Compiling .pio\build\esp32dev\lib38b\Blynk\utility\BlynkTimeUtils.cpp.o
+Compiling .pio\build\esp32dev\lib38b\Blynk\utility\BlynkTimer.cpp.o
+Compiling .pio\build\esp32dev\lib38b\Blynk\utility\utility.cpp.o
+Compiling .pio\build\esp32dev\lib425\Wire\Wire.cpp.o
+Compiling .pio\build\esp32dev\libaf7\LiquidCrystal_I2C\LiquidCrystal_I2C.cpp.o
+Compiling .pio\build\esp32dev\lib57c\Preferences\Preferences.cpp.o
+Archiving .pio\build\esp32dev\libbda\libNetwork.a
+Compiling .pio\build\esp32dev\FrameworkArduino\ColorFormat.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\Esp.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\FirmwareMSC.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\FunctionalInterrupt.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\HEXBuilder.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\HWCDC.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\HardwareSerial.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\HashBuilder.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\IPAddress.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\MD5Builder.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\MacAddress.cpp.o
+Archiving .pio\build\esp32dev\lib75a\libWiFi.a
+Compiling .pio\build\esp32dev\FrameworkArduino\Print.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\Stream.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\StreamString.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\StringUtils.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\Tone.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\USB.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\USBCDC.cpp.o
+Archiving .pio\build\esp32dev\lib38b\libBlynk.a
+Compiling .pio\build\esp32dev\FrameworkArduino\USBHost.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\USBMSC.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\WMath.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\WString.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\base64.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\cbuf.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\chip-debug-report.cpp.o
+Archiving .pio\build\esp32dev\lib425\libWire.a
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-adc.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-bt.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-cpu.c.o
+In file included from .pio\libdeps\esp32dev\LiquidCrystal_I2C\LiquidCrystal_I2C.cpp:3:
+.pio\libdeps\esp32dev\LiquidCrystal_I2C\LiquidCrystal_I2C.cpp: In member function 'virtual size_t LiquidCrystal_I2C::write(uint8_t)':
+.pio\libdeps\esp32dev\LiquidCrystal_I2C\LiquidCrystal_I2C.h:53:12: warning: 'B00000001' is deprecated: use 0b00000001 instead [-Wdeprecated-declarations]
+   53 | #define Rs B00000001  // Register select bit
+      |            ^~~~~~~~~
+.pio\libdeps\esp32dev\LiquidCrystal_I2C\LiquidCrystal_I2C.cpp:11:21: note: in expansion of macro 'Rs'
+   11 |         send(value, Rs);
+      |                     ^~
+In file included from C:\Users\ASUS\.platformio\packages\framework-arduinoespressif32\cores\esp32/Arduino.h:40,
+                 from .pio\libdeps\esp32dev\LiquidCrystal_I2C\LiquidCrystal_I2C.cpp:7:
+C:\Users\ASUS\.platformio\packages\framework-arduinoespressif32\cores\esp32/binary.h:53:3: note: declared here
+   53 |   B00000001 DEPRECATED(0b00000001) = 1,
+      |   ^~~~~~~~~
+.pio\libdeps\esp32dev\LiquidCrystal_I2C\LiquidCrystal_I2C.cpp: In member function 'void LiquidCrystal_I2C::pulseEnable(uint8_t)':
+.pio\libdeps\esp32dev\LiquidCrystal_I2C\LiquidCrystal_I2C.h:51:12: warning: 'B00000100' is deprecated: use 0b00000100 instead [-Wdeprecated-declarations]
+   51 | #define En B00000100  // Enable bit
+      |            ^~~~~~~~~
+.pio\libdeps\esp32dev\LiquidCrystal_I2C\LiquidCrystal_I2C.cpp:274:31: note: in expansion of macro 'En'
+  274 |         expanderWrite(_data | En);      // En high
+      |                               ^~
+C:\Users\ASUS\.platformio\packages\framework-arduinoespressif32\cores\esp32/binary.h:73:3: note: declared here
+   73 |   B00000100 DEPRECATED(0b00000100) = 4,
+      |   ^~~~~~~~~
+.pio\libdeps\esp32dev\LiquidCrystal_I2C\LiquidCrystal_I2C.h:51:12: warning: 'B00000100' is deprecated: use 0b00000100 instead [-Wdeprecated-declarations]
+   51 | #define En B00000100  // Enable bit
+      |            ^~~~~~~~~
+.pio\libdeps\esp32dev\LiquidCrystal_I2C\LiquidCrystal_I2C.cpp:277:32: note: in expansion of macro 'En'
+  277 |         expanderWrite(_data & ~En);     // En low
+      |                                ^~
+C:\Users\ASUS\.platformio\packages\framework-arduinoespressif32\cores\esp32/binary.h:73:3: note: declared here
+   73 |   B00000100 DEPRECATED(0b00000100) = 4,
+      |   ^~~~~~~~~
+Archiving .pio\build\esp32dev\libaf7\libLiquidCrystal_I2C.a
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-dac.c.o
+Archiving .pio\build\esp32dev\lib57c\libPreferences.a
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-gpio.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-hosted.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-i2c-ng.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-i2c-slave.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-i2c.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-ldo.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-ledc.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-log-wrapper.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-matrix.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-misc.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-periman.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-psram.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-rgb-led.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-rmt.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-sigmadelta.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-spi.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-time.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-timer.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-tinyusb.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-touch-ng.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-touch.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\esp32-hal-uart.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\firmware_msc_fat.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\freertos_stats.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\idf_openthread_mpool_wrapper.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\libb64\cdecode.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\libb64\cencode.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\main.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\stdlib_noniso.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\wiring_pulse.c.o
+Compiling .pio\build\esp32dev\FrameworkArduino\wiring_shift.c.o
+Archiving .pio\build\esp32dev\libFrameworkArduino.a
+Linking .pio\build\esp32dev\firmware.elf
+Retrieving maximum program size .pio\build\esp32dev\firmware.elf
+Checking size .pio\build\esp32dev\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  15.4% (used 50324 bytes from 327680 bytes)
+Flash: [========  ]  79.6% (used 1042977 bytes from 1310720 bytes)
+Building .pio\build\esp32dev\firmware.bin
+esptool v5.4.0
+Creating ESP32 image...
+Merged 3 ELF sections.
+Successfully created ESP32 image.
+Configuring upload protocol...
+AVAILABLE: cmsis-dap, esp-bridge, esp-prog, espota, esptool, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa
+CURRENT: upload_protocol = esptool
+Looking for upload port...
+Using manually specified: COM5
+Uploading .pio\build\esp32dev\firmware.bin
+esptool v5.4.0
+Serial port COM5:
+Connecting....
+Connected to ESP32 on COM5:
+Chip type:          ESP32-D0WD-V3 (revision v3.1)
+Features:           Wi-Fi, BT, Dual Core + LP Core, 240MHz, Vref calibration in eFuse, Coding Scheme None
+Crystal frequency:  40MHz
+MAC:                48:e7:29:b2:c4:9c
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+
+Configuring flash size...
+
+Writing 'D:\IOT\.pio\build\esp32dev\bootloader.bin' at 0x00001000...
+SHA digest in image updated.
+Flash will be erased from 0x00001000 to 0x00006fff...
+Compressed 23520 bytes to 15099...
+Writing at 0x00006be0 ============================== 100.0% 14.75kB/14.75kB [1s] 
+Wrote 23520 bytes (15099 compressed) at 0x00001000 in 1.7 seconds (112.1 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Writing 'D:\IOT\.pio\build\esp32dev\partitions.bin' at 0x00008000...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Compressed 3072 bytes to 146...
+Writing at 0x00008c00 ============================== 100.0% 146B/146B [0s] 
+Wrote 3072 bytes (146 compressed) at 0x00008000 in 0.1 seconds (366.0 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Writing 'C:\Users\ASUS\.platformio\packages\framework-arduinoespressif32\tools\partitions\boot_app0.bin' at 0x0000e000...
+Flash will be erased from 0x0000e000 to 0x0000ffff...
+Compressed 8192 bytes to 47...
+Writing at 0x00010000 ============================== 100.0% 47B/47B [0s] 
+Wrote 8192 bytes (47 compressed) at 0x0000e000 in 0.1 seconds (567.2 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Writing '.pio\build\esp32dev\firmware.bin' at 0x00010000...
+Flash will be erased from 0x00010000 to 0x00112fff...
+Compressed 1057488 bytes to 653804...
+Writing at 0x0001c25a >                                2.5% 16.00kB/638.48kB [1s] 
+Writing at 0x0002769c =>                               5.0% 32.00kB/638.48kB [2s] 
+Writing at 0x0002fc2e ==                               7.5% 48.00kB/638.48kB [4s] 
+Writing at 0x0003a805 ===                             10.0% 64.00kB/638.48kB [5s] 
+Writing at 0x000401da ===>                            12.5% 80.00kB/638.48kB [7s] 
+Writing at 0x0004787c ====>                           15.0% 96.00kB/638.48kB [8s] 
+Writing at 0x00051475 =====                           17.5% 112.00kB/638.48kB [10s] 
+Writing at 0x0005ac83 ======                          20.0% 128.00kB/638.48kB [11s] 
+Writing at 0x00062d45 ======>                         22.6% 144.00kB/638.48kB [13s] 
+Writing at 0x0006808b =======>                        25.1% 160.00kB/638.48kB [14s] 
+Writing at 0x0006da30 ========                        27.6% 176.00kB/638.48kB [16s] 
+Writing at 0x0007314d =========                       30.1% 192.00kB/638.48kB [17s] 
+Writing at 0x000785a5 =========>                      32.6% 208.00kB/638.48kB [18s] 
+Writing at 0x0007dbe8 ==========>                     35.1% 224.00kB/638.48kB [20s] 
+Writing at 0x000833b8 ===========                     37.6% 240.00kB/638.48kB [21s] 
+Writing at 0x000887cc ============                    40.1% 256.00kB/638.48kB [23s] 
+Writing at 0x0008e2e2 ============>                   42.6% 272.00kB/638.48kB [24s] 
+Writing at 0x0009379b =============>                  45.1% 288.00kB/638.48kB [26s] 
+Writing at 0x00098b7e ==============                  47.6% 304.00kB/638.48kB [27s] 
+Writing at 0x0009e302 ===============                 50.1% 320.00kB/638.48kB [29s] 
+Writing at 0x000a3cb7 ===============>                52.6% 336.00kB/638.48kB [30s] 
+Writing at 0x000a95dc ================>               55.1% 352.00kB/638.48kB [32s] 
+Writing at 0x000aedea =================               57.6% 368.00kB/638.48kB [33s] 
+Writing at 0x000b4b76 ==================              60.1% 384.00kB/638.48kB [35s] 
+Writing at 0x000ba08e ==================>             62.6% 400.00kB/638.48kB [36s] 
+Writing at 0x000bf441 ===================>            65.2% 416.00kB/638.48kB [37s] 
+Writing at 0x000c5135 ====================            67.7% 432.00kB/638.48kB [39s] 
+Writing at 0x000cad41 =====================           70.2% 448.00kB/638.48kB [40s] 
+Writing at 0x000d04d0 =====================>          72.7% 464.00kB/638.48kB [42s] 
+Writing at 0x000d5b94 ======================>         75.2% 480.00kB/638.48kB [43s] 
+Writing at 0x000db688 =======================         77.7% 496.00kB/638.48kB [45s] 
+Writing at 0x000e1831 ========================        80.2% 512.00kB/638.48kB [46s] 
+Writing at 0x000e70a2 ========================>       82.7% 528.00kB/638.48kB [48s] 
+Writing at 0x000edacb =========================>      85.2% 544.00kB/638.48kB [49s] 
+Writing at 0x000f6d67 ==========================      87.7% 560.00kB/638.48kB [51s] 
+Writing at 0x000fc221 ===========================     90.2% 576.00kB/638.48kB [52s] 
+Writing at 0x001017b6 ===========================>    92.7% 592.00kB/638.48kB [54s] 
+Writing at 0x00107192 ============================>   95.2% 608.00kB/638.48kB [55s] 
+Writing at 0x0010ccf1 =============================   97.7% 624.00kB/638.48kB [56s] 
+Writing at 0x001122d0 ============================== 100.0% 638.48kB/638.48kB [58s] 
+Wrote 1057488 bytes (653804 compressed) at 0x00010000 in 58.4 seconds (144.9 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Hard resetting via RTS pin...
+======================== [SUCCESS] Took 124.91 seconds ========================

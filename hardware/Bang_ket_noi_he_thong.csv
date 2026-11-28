@@ -1,0 +1,10 @@
+﻿Thành phần,Tín hiệu,Kết nối,Chức năng
+Module MQ-3,A0,GPIO36 / VP,Đường lấy mẫu analog
+Module MQ-3,D0,GPIO27 / D27,Kết nối ngõ ra số
+Module MQ-3,VCC,VIN ESP32,Nguồn cấp module
+LCD 1602,VCC,VIN ESP32,Nguồn cấp LCD
+LCD 1602,SDA,GPIO21 / D21,Dữ liệu I2C
+LCD 1602,SCL,GPIO22 / D22,Xung clock I2C
+LED đỏ,Điều khiển,GPIO26 / D26,HIGH: bật; LOW: tắt
+Các khối,GND,GND chung,Tham chiếu điện áp
+Laptop,USB,USB ESP32 / CP210x,"Nguồn, lập trình và Serial"

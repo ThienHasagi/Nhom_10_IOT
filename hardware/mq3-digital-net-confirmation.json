@@ -1,0 +1,7 @@
+{
+  "confirmed_by": "user visual observation",
+  "from": "MQ-3 D0",
+  "to": "ESP32 D27 / GPIO27",
+  "used_by_current_firmware": false,
+  "independent_continuity_measurement": false
+}

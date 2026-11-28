@@ -1,0 +1,25 @@
+.pio/
+include/secrets.h
+backups/
+
+# Generated local files and editor settings
+__pycache__/
+*.py[cod]
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+
+# Disposable browser profiles created while rendering PDFs and previews
+hardware/.*/
+hardware/.viewer*.png
+presentation/.preview*/
+presentation/.export*/
+presentation/.pdf-export*/
+presentation/.presentation*/
+
+# Keep the model and rendered assets used by the presentation source;
+# omit duplicate and superseded PowerPoint/PDF working copies.
+presentation/.working/*.pptx
+presentation/.working/*.pdf
+
+# Local upload/audit reports
+.publish/

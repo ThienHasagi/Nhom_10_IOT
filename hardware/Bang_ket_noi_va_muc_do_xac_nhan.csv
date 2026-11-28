@@ -1,0 +1,11 @@
+﻿Từ,Đến,Bằng chứng,Giới hạn xác nhận
+"MQ-3, ngõ analog AO",ESP32 GPIO36 / VP,Firmware MQ3_PIN=36; ADC đã có dữ liệu trên cloud,Đích chức năng đã xác định; tuyến vật lý và vai trò U? chưa đo
+"MQ-3, D0",ESP32 GPIO27 / D27,Người dùng quan sát và xác nhận đường nối D0–D27,Firmware hiện tại không cấu hình/đọc GPIO27; chưa đo thông mạch độc lập
+LCD / SDA,ESP32 GPIO21 / D21,"Wire.begin(21,22); cáp LCD 4 dây",Cần chốt thứ tự giắc và đo thông mạch
+LCD / SCL,ESP32 GPIO22 / D22,"Wire.begin(21,22); cáp LCD 4 dây",Cần chốt thứ tự giắc và đo thông mạch
+GPIO26 / D26,R1 → LED1 → GND (tái dựng),"LED_PIN=26, HIGH bật; thấy R1 và LED đỏ","Chưa đo trị số R1, cực LED và tính liên tục nhánh"
+VCC_MQ,"VIN ESP32, cùng net với VCC_LCD",Người dùng quan sát và xác nhận đường nối,Chưa đo điện áp VIN/module và AO; chưa đo thông mạch độc lập
+VCC_LCD,"VIN ESP32, cùng net với VCC_MQ",Người dùng quan sát và xác nhận đường nối,"Đo điện áp VIN/LCD, mức SDA/SCL và vị trí pull-up"
+GND ngoại vi,GND ESP32 (tham chiếu chung dự kiến),Cần cùng tham chiếu để đo ADC và giao tiếp,Đo thông mạch khi mất nguồn
+USB laptop,Cổng USB trên ESP32 DevKit,"Ảnh, CP210x COM5, log nạp thành công",Đã xác định giao tiếp; chưa đo rail nguồn
+U? IC trên PCB,Chưa xác định,Thấy IC SMD ở mặt hàn gần giắc cảm biến,Cần ảnh đọc rõ mã và đo từng chân
